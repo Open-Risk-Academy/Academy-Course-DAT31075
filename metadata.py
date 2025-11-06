@@ -1,0 +1,18 @@
+metadata = {'cube:dimensions': {'bands': {'type': 'bands', 'values': ['ssm']},
+                                't': {'extent': ['2014-10-03T00:00:00Z', None], 'type': 'temporal'},
+                                'x': {'axis': 'x', 'extent': [-11.0, 50.0], 'reference_system': 4326,
+                                      'step': 0.008928571428571, 'type': 'spatial'},
+                                'y': {'axis': 'y', 'extent': [35.0, 72.0], 'reference_system': 4326,
+                                      'step': 0.008928571428571, 'type': 'spatial'}},
+            'description': 'Surface Soil Moisture at 1km resolution over Europe, daily. Surface Soil Moisture (SSM) is the relative water content of the top few centimetres soil, describing how wet or dry the soil is in its topmost layer, expressed in percent saturation. It is measured by satellite radar sensors and allows insights in local precipitation impacts and soil conditions.',
+            'extent': {'spatial': {'bbox': [[-11.0, 35.0, 50.0, 72.0]]},
+                       'temporal': {'interval': [['2014-10-03T00:00:00Z', None]]}}, 'id': 'CGLS_SSM_V1_EUROPE',
+            'license': 'free', 'links': [
+        {'href': 'https://land.copernicus.eu/global/products/ssm', 'rel': 'alternate', 'title': 'Product web page.'},
+        {'href': 'https://openeofed.dataspace.copernicus.eu/openeo/1.2/collections', 'rel': 'root'},
+        {'href': 'https://openeofed.dataspace.copernicus.eu/openeo/1.2/collections', 'rel': 'parent'},
+        {'href': 'https://openeofed.dataspace.copernicus.eu/openeo/1.2/collections/CGLS_SSM_V1_EUROPE', 'rel': 'self'}],
+            'stac_extensions': ['https://stac-extensions.github.io/datacube/v2.2.0/schema.json',
+                                'https://stac-extensions.github.io/eo/v1.1.0/schema.json'], 'stac_version': '0.9.0',
+            'summaries': {'federation:backends': ['terrascope']},
+            'title': 'Copernicus Land Surface Soil Moisture product V1 over Europe, 1km resolution, daily'}

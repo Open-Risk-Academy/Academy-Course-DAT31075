@@ -1,0 +1,9 @@
+[project]
+name = "academy-course-dat31075"
+version = "0.1.0"
+description = "Supporting material for the Open Risk Academy course: Working with Copernicus Satellite Data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openeo>=0.46.0",
+]
